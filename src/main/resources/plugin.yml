@@ -1,0 +1,16 @@
+name: AsyncTeleport
+main: dev.expert.asyncteleport.AsyncTeleport
+version: 1.0
+api-version: 1.21
+folia-supported: true
+
+commands:
+  atp:
+    description: Async teleport command (clone of vanilla /tp)
+    usage: /atp <...>
+    permission: atp.tp
+
+permissions:
+  atp.tp:
+    description: Permission to use /atp
+    default: op

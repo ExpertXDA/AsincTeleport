@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="AsyncTeleport:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/AsyncTeleport_jar</output-path>
+    <root id="archive" name="AsyncTeleport.jar">
+      <element id="module-output" name="AsyncTeleport" />
+    </root>
+  </artifact>
+</component>
